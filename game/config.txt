@@ -1,0 +1,5 @@
+Game_name:中大第一次體驗;
+Game_key:8395d3b206ca738;
+Title_img:WebGAL_New_Enter_Image.webp;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
